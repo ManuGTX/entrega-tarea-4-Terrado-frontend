@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import {
   FlatList, Image, Modal, Pressable, Text, TextInput, TextStyle, View, ViewStyle
 } from "react-native";
+import { API_URL } from './config';
 
 type Producto = {
   id: number;
@@ -11,8 +12,6 @@ type Producto = {
   descripcion: string;
   imagen: string;
 };
-
-const API_URL = 'http://192.168.1.12:3000'; //cambiar por la ip de TU servidor express
 
 export default function Galeria() {
   const containerStyles: ViewStyle = {
